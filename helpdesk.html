@@ -8,7 +8,8 @@
     <meta name="keywords" content="html">
     <title>CWA Help Desk Appointment</title>
 </head>
-
+<body>
+<img src="logo.png" alt="The Swinburne Logo">
 <h1>CWA Help Desk Appointment</h1>
 
 <p>The Help Desk is locatated in ATC620. Open 10:30 to 19:00 Monday to Friday.</p>
@@ -48,6 +49,29 @@
     </fieldset>
     <fieldset>
         <legend>Your Issue</legend>
-        
+        <p><label for="HTML">HTML</label> 
+		    <input type="checkbox" id="HTML" name="category[]" value="HTML"/>
+            <label for="CSS">CSS</label> 
+		    <input type="checkbox" id="CSS" name="category[]" value="CSS"/>
+            <label for="Java">Javascript</label> 
+		    <input type="checkbox" id="Java" name="category[]" value="Java"/>
+            <label for="PHP">PHP</label> 
+		    <input type="checkbox" id="PHP" name="category[]" value="PHP"/>
+            <label for="SQL">MYSQL</label> 
+		    <input type="checkbox" id="SQL" name="category[]" value="SQL"/>
+		</p>
     </fieldset>
+    <fieldset>
+        <legend>Preffered Date/Time</legend>
+        <p><label for="date">Date</label> 
+			<input type="date" name= "date" id="date"/>
+		</p>
+        <p><label for="time">Time</label>
+            <input type="time" name="time" id="time"/>
+        </p>
+    </fieldset>
+    <input type= "submit" value="Book"/>
+	<input type= "reset" value="Reset Form"/>
 </form>
+</body>
+</html>
