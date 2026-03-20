@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lab03">
+    <meta name="author" content="Harry McDonald">
+    <meta name="keywords" content="html">
+    <title>CWA Help Desk Appointment</title>
+</head>
+
+<h1>CWA Help Desk Appointment</h1>
+
+<p>The Help Desk is locatated in ATC620. Open 10:30 to 19:00 Monday to Friday.</p>
+
+<p>Check Blackboard for when CWA tutors will be there</p>
+
+<form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
+    <fieldset>
+        <legend>Student Details</legend>
+        <p><label for="StudentId">Student ID</label> 
+		    <input type="text" name= "StudentId" id="StudentId" maxlength="20" size="10" required="required"/>
+		</p>
+        <p><label for="Givenname">Given Name</label>
+            <input type="text" name="Givenname" id="Givenname" maxlength="20" size="10" required="required"/>
+            <label for="Familyname">Family Name</label>
+            <input type="text" name="Familyname" id="Familyname" maxlength="30" size="10" required="required"/>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Your Unit</legend>
+        <p><label for="COS10011">COS10011</label> 
+			<input type="radio" id="COS10011" name="unit" value="COS10011"/>
+            <label for="COS60004">COS60004</label> 
+			<input type="radio" id="COS60004" name="unit" value="COS60004"/>
+            <label for="COS10011">COS10011</label> 
+			<input type="radio" id="COS60007" name="unit" value="COS60007"/>
+		</p>
+        <p><label for="yourtutor">Your Tutor</label> 
+			<select name="Your Tutor" id="yourtutor">
+				<option value="Tutor1">Tutor no.1</option>			
+                <option value="Tutor2">Tutor no.2</option>
+                <option value="Tutor3">Tutor no.3</option>
+                <option value="Tutor4">Tutor no.4</option>
+                <option value="Tutor5">Tutor no.5</option>
+			</select>
+		</p>
+    </fieldset>
+    <fieldset>
+        <legend>Your Issue</legend>
+        
+    </fieldset>
+</form>
